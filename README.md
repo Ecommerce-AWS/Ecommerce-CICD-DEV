@@ -1,4 +1,4 @@
-﻿# Ecommerce-CICD-DEV
+# Ecommerce-CICD-DEV
 
 Environment-specific CI/CD repo.
 
